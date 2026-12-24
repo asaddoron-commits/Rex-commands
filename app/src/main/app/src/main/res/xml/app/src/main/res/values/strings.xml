@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Rex Commands</string>
+    <string name="a11y_desc">Вставка выбранной команды в активное поле чата без описания.</string>
+</resources>
